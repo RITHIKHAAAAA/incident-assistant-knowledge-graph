@@ -1,0 +1,7 @@
+incident,service,assigned_team
+Database Timeout,Payment API,Database Team
+Database Timeout,Order Service,Database Team
+Redis Connection Failure,Order Service,Backend Team
+Mailbox Sync Failure,Email Service,Messaging Team
+VPN Authentication Failure,VPN Gateway,Network Team
+API Latency Spike,User Management API,DevOps Team

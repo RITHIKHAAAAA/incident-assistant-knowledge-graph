@@ -1,0 +1,17 @@
+__pycache__/
+.ipynb_checkpoints/
+
+*.pth
+*.bin
+*.pt
+*.ckpt
+*.safetensors
+*.pdf
+*.txt
+*.jsonl
+
+outputs/
+checkpoints/
+
+venv/
+.env

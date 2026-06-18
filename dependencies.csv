@@ -1,0 +1,9 @@
+source,relationship,target
+Gateway,depends_on,Payment API
+Gateway,depends_on,Order API
+Payment API,uses,PostgreSQL
+Order API,uses,Redis
+Payment API,owned_by,Backend Team
+Order API,owned_by,Backend Team
+PostgreSQL,hosted_on,DB Server
+Redis,hosted_on,Cache Server

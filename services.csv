@@ -1,0 +1,8 @@
+service,depends_on,owned_by
+Payment API,PostgreSQL,Backend Team
+Order Service,PostgreSQL,Backend Team
+Inventory Service,PostgreSQL,Backend Team
+Order Service,Redis Cache,Backend Team
+Email Service,Exchange Server,Messaging Team
+VPN Gateway,LDAP Server,Network Team
+User Management API,LDAP Server,Backend Team

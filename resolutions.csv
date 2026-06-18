@@ -1,0 +1,7 @@
+incident,resolution
+Database Timeout,Increase DB Pool Size
+Database Timeout,Restart Database Service
+Redis Connection Failure,Restart Redis
+Mailbox Sync Failure,Restart Exchange Connector
+VPN Authentication Failure,Reset VPN Credentials
+API Latency Spike,Scale API Pods
